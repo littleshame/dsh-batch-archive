@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-batch-archive',
+  id: 'dsh-batch-archive',
   factory(require) {
     const React = require('react');
     const {

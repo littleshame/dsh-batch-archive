@@ -1,11 +1,27 @@
 {
-  "name": "@local/dsh-batch-archive",
+  "name": "dsh-batch-archive",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
+  "description": "Batch-archive and restore DeepSeek Harness sessions across workspaces.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh-bundle",
+    "archive",
+    "sessions"
+  ],
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/littleshame/dsh-batch-archive.git"
+  },
+  "homepage": "https://github.com/littleshame/dsh-batch-archive#readme",
+  "bugs": {
+    "url": "https://github.com/littleshame/dsh-batch-archive/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "exports": {
     ".": "./index.js",
