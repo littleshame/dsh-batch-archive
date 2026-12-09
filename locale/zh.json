@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "批量归档",
+    "description": "跨工作区批量归档与恢复会话：筛选、搜索、按时间排序、多选后一次性归档。",
+    "detail": "docs/DETAIL.md"
+  }
+}

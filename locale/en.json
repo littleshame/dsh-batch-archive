@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Batch archive",
+    "description": "Batch-archive and restore sessions across workspaces: filter, search, sort by time, multi-select, and archive in one pass.",
+    "detail": "docs/DETAIL.md"
+  }
+}
